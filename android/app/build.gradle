@@ -1,0 +1,128 @@
+plugins {
+    id "com.android.application"
+    // START: FlutterFire Configuration
+    id 'com.google.gms.google-services'
+    // END: FlutterFire Configuration
+    id "kotlin-android"
+    // The Flutter Gradle Plugin must be applied after the Android and Kotlin Gradle plugins.
+    id "dev.flutter.flutter-gradle-plugin"
+}
+
+def keystoreProperties = new Properties()
+def keystorePropertiesFile = rootProject.file('key.properties')
+if (keystorePropertiesFile.exists()) {
+    keystoreProperties.load(new FileInputStream(keystorePropertiesFile))
+}
+//com.smartring.smartring
+android {
+    namespace = "com.smartring.smartring"
+    //useLibrary = 'org.apache.http.legacy'
+    compileSdk = 35
+    ndkVersion = flutter.ndkVersion
+
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_1_8
+        targetCompatibility = JavaVersion.VERSION_1_8
+    }
+
+    kotlinOptions {
+        jvmTarget = JavaVersion.VERSION_1_8
+    }
+
+    defaultConfig {
+        // TODO: Specify your own unique Application ID (https://developer.android.com/studio/build/application-id.html).
+        applicationId = "com.smartring.smartring"
+        // You can update the following values to match your application needs.
+        // For more information, see: https://flutter.dev/to/review-gradle-config.
+        minSdk = 26
+        targetSdk = 34
+        versionCode = 14
+        versionName = "0.1.5"
+    }
+
+    signingConfigs {
+        release {
+            if (keystorePropertiesFile.exists()) {
+                keyAlias keystoreProperties['keyAlias']
+                keyPassword keystoreProperties['keyPassword']
+                storeFile keystoreProperties['storeFile'] ? file(keystoreProperties['storeFile']) : null
+                storePassword keystoreProperties['storePassword']
+            }
+//            keyAlias keystoreProperties['keyAlias']
+//            keyPassword keystoreProperties['keyPassword']
+//            storeFile keystoreProperties['storeFile'] ? file(keystoreProperties['storeFile']) : null
+//            storePassword keystoreProperties['storePassword']
+        }
+    }
+
+    buildTypes {
+        release {
+            if (keystorePropertiesFile.exists()) {
+                signingConfig signingConfigs.release
+            }
+            minifyEnabled false
+            shrinkResources false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+//        release {
+//            // TODO: Add your own signing config for the release build.
+//            // Signing with the debug keys for now, so `flutter run --release` works.
+//            signingConfig = signingConfigs.release
+//        }
+    }
+
+    sourceSets {
+        main {
+            jniLibs.srcDirs = ['libs']
+         //   manifest.srcFile 'AndroidManifest.xml'
+        //    java.srcDirs = ['src']
+          //  resources.srcDirs = ['src']
+          //  aidl.srcDirs = ['src']
+         //   renderscript.srcDirs = ['src']
+           // res.srcDirs = ['res']
+            assets.srcDirs = ['assets']
+        }
+
+   //     androidTest.setRoot('tests')
+        debug.setRoot('build-types/debug')
+        release.setRoot('build-types/release')
+    }
+    buildFeatures {
+        renderScript true
+        aidl true
+    }
+
+    android.applicationVariants.all { variant ->
+        variant.outputs.all {
+            if (variant.buildType.name.equals("release"))
+                outputFileName = new Date().format("yyyyMMdd") + "/JYSDK_V${variant.versionName}.apk"
+        }
+    }
+
+    configurations.all{
+        resolutionStrategy.eachDependency{ DependencyResolveDetails details ->
+            if (details.requested.group == 'com.android.support' && !details.requested.name.startsWith("multidex")) {
+                details.useVersion '28.0.0'
+            }
+        }
+    }
+}
+
+flutter {
+    source = "../.."
+}
+dependencies {
+    implementation fileTree(dir: 'libs', include: '*.jar')
+    implementation 'com.github.angads25:filepicker:1.1.1'
+    implementation 'androidx.appcompat:appcompat:1.7.0'
+    implementation 'com.android.support:support-v4:33.0.0'
+    implementation 'com.loopj.android:android-async-http:1.4.11'
+    implementation 'com.github.GCX-HCI:tray:0.12.0'
+    implementation 'io.github.lucksiege:pictureselector:v3.11.1'
+    implementation 'io.github.lucksiege:compress:v3.11.1'
+    implementation 'io.github.lucksiege:ucrop:v3.11.1'
+    implementation 'com.squareup.okhttp3:okhttp:4.12.0'
+    implementation "com.github.bumptech.glide:glide:4.11.0"
+    implementation(name: 'android-smartband-sdk-sxrblejy2library-release', ext: 'aar')
+    implementation(name: 'android-smartband-sdk-sxrblejy2aidl-release', ext: 'aar')
+}

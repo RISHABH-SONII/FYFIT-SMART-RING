@@ -1,0 +1,2 @@
+/Users/inurum5/Projects/Flutter Projects/smart_ring/android/app/.cxx/Debug/3i1m3a2l/x86_64/CMakeFiles/edit_cache.dir
+/Users/inurum5/Projects/Flutter Projects/smart_ring/android/app/.cxx/Debug/3i1m3a2l/x86_64/CMakeFiles/rebuild_cache.dir

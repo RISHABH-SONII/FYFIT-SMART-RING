@@ -1,0 +1,166 @@
+<!--<resources>-->
+<!--    <string name="app_name">JYSDK</string>-->
+
+<!--    <string name="bind">绑定服务</string>-->
+<!--    <string name="unbind">解绑服务</string>-->
+<!--    <string name="scan">扫描</string>-->
+<!--    <string name="connect">连接</string>-->
+<!--    <string name="disconnect">断连</string>-->
+<!--    <string name="send_call_notificatioin">发送提醒</string>-->
+<!--    <string name="sync_time">获取当前运动数据</string>-->
+<!--    <string name="set_time">设置设备时间</string>-->
+<!--    <string name="set_parameters">设置设备参数</string>-->
+<!--    <string name="set_userinfo">设置个人信息</string>-->
+<!--    <string name="set_vir">手环振动</string>-->
+<!--    <string name="set_photo">拍照模式</string>-->
+<!--    <string name="set_idletime">久坐提醒时间</string>-->
+<!--    <string name="set_sleep">设置睡眠时间段</string>-->
+<!--    <string name="read_batery">读取设备电量</string>-->
+<!--    <string name="read_deviceinfo">读取手环信息</string>-->
+<!--    <string name="set_alarm">设置闹钟</string>-->
+<!--    <string name="openheart">开启测试心率</string>-->
+<!--    <string name="closeheart">关闭测试心率</string>-->
+<!--    <string name="set_autoheart">自动测试心率</string>-->
+<!--    <string name="set_fuzhu">特殊模式</string>-->
+<!--    <string name="set_showmode">设置显示模式</string>-->
+<!--    <string name="getdata">获取历史数据</string>-->
+<!--    <string name="set_device_code">设置机器串码</string>-->
+<!--    <string name="get_device_code">获取机器串码</string>-->
+
+<!--    <string name="set_heart_range">设置心率区间</string>-->
+<!--    <string name="get_band_function">获取手环功能</string>-->
+<!--    <string name="set_uuid">切换默认处理</string>-->
+
+<!--    <string name="ecg_open">打开心电</string>-->
+<!--    <string name="ecg_close">关闭心电</string>-->
+<!--    <string name="ecg_playback">心电回放</string>-->
+<!--    <string name="ecg_report">心电报告</string>-->
+<!--    <string name="ecg_sync">同步心电</string>-->
+<!--    <string name="ecg_test">测试心电</string>-->
+<!--    <string name="set_name">修改名称</string>-->
+<!--    <string name="get_rssi">获取信号</string>-->
+
+<!--    <string name="ecg_auto">自动测试</string>-->
+<!--    <string name="ecg_auto_name">输入测试手环名称</string>-->
+<!--    <string name="ecg_heart">心率</string>-->
+<!--    <string name="ecg_band">手环</string>-->
+<!--    <string name="ecg_chest">胸贴</string>-->
+
+<!--    <string name="set_reminder_time">设置提醒时间</string>-->
+<!--    <string name="set_reminder_text">设置提醒内容</string>-->
+
+<!--    <string name="set_bp_adjust">设置血压校准</string>-->
+<!--    <string name="set_appid">Set AppId</string>-->
+
+<!--    <string name="set_sms_rsp_content">设置短信快速回复内容</string>-->
+<!--    <string name="set_ecard_content">设置电子卡包</string>-->
+<!--    <string name="set_contact">设置联系人</string>-->
+<!--    <string name="set_ota_firmware">固件升级</string>-->
+<!--    <string name="set_ota_dial">表盘更新</string>-->
+<!--    <string name="set_ota_wallpaper">壁纸更新</string>-->
+<!--    <string name="get_device_dialinfo">读取设备屏幕信息</string>-->
+
+<!--    <string name="state_ble_stack_error">Reactivate Bluetooth</string>-->
+<!--    <string name="permission_location">In order to scan ble device, we need to request location permission.</string>-->
+<!--    <string name="permission_ble_scan">Please open ble scan permissions</string>-->
+<!--    <string name="permission_ble_connect">Please open ble connect permissions</string>-->
+<!--    <string name="action_cancel">Cancel</string>-->
+<!--    <string name="action_ok">Confirm</string>-->
+
+<!--    <string name="set_factorytestmode">工厂测试模式</string>-->
+<!--    <string name="set_factorytestmode_open">开始测试</string>-->
+<!--    <string name="set_factorytestmode_close">停止测试</string>-->
+
+<!--    <string name="Custom_Screen">Dial market</string>-->
+<!--    <string name="Download_Dail">Dial download</string>-->
+
+<!--    <string name="Device_Busy">The device is synchronizing data, trying again later.</string>-->
+<!--    <string name="Image_Frame_Error">Unable to get the cropped image, please select again!</string>-->
+
+<!--    <string name="action_bt_setting">Goto BT Settings</string>-->
+<!--    <string name="msg_bt_pair_error">Bluetooth automatic connection fails, please go to the Bluetooth settings page to manually click on the name of the bracelet to connect:</string>-->
+
+<!--</resources>-->
+<resources>
+    <string name="app_name">JYSDK</string>
+
+    <string name="bind">Bind Service</string>
+    <string name="unbind">Unbind Service</string>
+    <string name="scan">Scan</string>
+    <string name="connect">Connect</string>
+    <string name="disconnect">Disconnect</string>
+    <string name="send_call_notificatioin">Send Notification</string>
+    <string name="sync_time">Get Current Exercise Data</string>
+    <string name="set_time">Set Device Time</string>
+    <string name="set_parameters">Set Device Parameters</string>
+    <string name="set_userinfo">Set Personal Information</string>
+    <string name="set_vir">Vibration</string>
+    <string name="set_photo">Camera Mode</string>
+    <string name="set_idletime">Sedentary Reminder Time</string>
+    <string name="set_sleep">Set Sleep Time Period</string>
+    <string name="read_batery">Read Device Battery</string>
+    <string name="read_deviceinfo">Read Device Info</string>
+    <string name="set_alarm">Set Alarm</string>
+    <string name="openheart">Start Heart Rate Test</string>
+    <string name="closeheart">Stop Heart Rate Test</string>
+    <string name="set_autoheart">Automatic Heart Rate Test</string>
+    <string name="set_fuzhu">Special Mode</string>
+    <string name="set_showmode">Set Display Mode</string>
+    <string name="getdata">Get Historical Data</string>
+    <string name="set_device_code">Set Device Serial Number</string>
+    <string name="get_device_code">Get Device Serial Number</string>
+
+    <string name="set_heart_range">Set Heart Rate Range</string>
+    <string name="get_band_function">Get Band Function</string>
+    <string name="set_uuid">Switch Default Handler</string>
+
+    <string name="ecg_open">Start ECG</string>
+    <string name="ecg_close">Stop ECG</string>
+    <string name="ecg_playback">ECG Playback</string>
+    <string name="ecg_report">ECG Report</string>
+    <string name="ecg_sync">Sync ECG</string>
+    <string name="ecg_test">ECG Test</string>
+    <string name="set_name">Change Name</string>
+    <string name="get_rssi">Get Signal Strength</string>
+
+    <string name="ecg_auto">Automatic Test</string>
+    <string name="ecg_auto_name">Enter Test Band Name</string>
+    <string name="ecg_heart">Heart Rate</string>
+    <string name="ecg_band">Band</string>
+    <string name="ecg_chest">Chest Strap</string>
+
+    <string name="set_reminder_time">Set Reminder Time</string>
+    <string name="set_reminder_text">Set Reminder Content</string>
+
+    <string name="set_bp_adjust">Set Blood Pressure Calibration</string>
+    <string name="set_appid">Set AppId</string>
+
+    <string name="set_sms_rsp_content">Set SMS Quick Reply Content</string>
+    <string name="set_ecard_content">Set E-Card Content</string>
+    <string name="set_contact">Set Contacts</string>
+    <string name="set_ota_firmware">Firmware Update</string>
+    <string name="set_ota_dial">Watch Face Update</string>
+    <string name="set_ota_wallpaper">Wallpaper Update</string>
+    <string name="get_device_dialinfo">Read Device Screen Info</string>
+
+    <string name="state_ble_stack_error">Reactivate Bluetooth</string>
+    <string name="permission_location">To scan for BLE devices, we need to request location permission.</string>
+    <string name="permission_ble_scan">Please enable BLE scan permission</string>
+    <string name="permission_ble_connect">Please enable BLE connect permission</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_ok">Confirm</string>
+
+    <string name="set_factorytestmode">Factory Test Mode</string>
+    <string name="set_factorytestmode_open">Start Test</string>
+    <string name="set_factorytestmode_close">Stop Test</string>
+
+    <string name="Custom_Screen">Dial Market</string>
+    <string name="Download_Dail">Dial Download</string>
+
+    <string name="Device_Busy">The device is synchronizing data, please try again later.</string>
+    <string name="Image_Frame_Error">Unable to get the cropped image, please select again!</string>
+
+    <string name="action_bt_setting">Go to Bluetooth Settings</string>
+    <string name="msg_bt_pair_error">Bluetooth automatic connection failed, please go to Bluetooth settings and manually click on the bracelet name to connect</string>
+
+</resources>

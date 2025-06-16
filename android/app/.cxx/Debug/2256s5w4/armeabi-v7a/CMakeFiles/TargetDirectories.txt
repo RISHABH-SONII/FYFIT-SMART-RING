@@ -1,0 +1,2 @@
+/Users/developer/code/AnoopProjects/smart_ring/android/app/.cxx/Debug/2256s5w4/armeabi-v7a/CMakeFiles/edit_cache.dir
+/Users/developer/code/AnoopProjects/smart_ring/android/app/.cxx/Debug/2256s5w4/armeabi-v7a/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "6839040124",
+    "project_id": "smartring-3620f",
+    "storage_bucket": "smartring-3620f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:6839040124:android:e9a5afa41829474e89f1f9",
+        "android_client_info": {
+          "package_name": "com.smartring.smartring"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBDssprdVlvzh7njXxoVrOzKpL77pFmUGw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

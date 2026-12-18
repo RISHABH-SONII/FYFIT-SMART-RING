@@ -119,6 +119,12 @@ lib/
 
 ---
 
+## 📦 Download APK (Preview & Review)
+
+- **Android Release APK**: [Download FYFIT Smart Ring APK](https://drive.google.com/file/d/1y5oWwbI5ihz3jyuY1yiG2BF6Z-sWCCJN/view?usp=sharing)
+
+---
+
 ## 📱 Android Native Notes
 
 - **Application ID / Package**: `com.smartring.smartring`

@@ -1,0 +1,2 @@
+/Users/inurum11/Rishabh_Projects/smart_ring/android/app/.cxx/RelWithDebInfo/6md213e3/x86/CMakeFiles/edit_cache.dir
+/Users/inurum11/Rishabh_Projects/smart_ring/android/app/.cxx/RelWithDebInfo/6md213e3/x86/CMakeFiles/rebuild_cache.dir

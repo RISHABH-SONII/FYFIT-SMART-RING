@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "published": true,
+  "featured": true,
+  "slug": "fyfit-smart-ring",
+  "title": "FYFIT — Smart Ring",
+  "category": "IoT / Mobile App",
+  "description": "A Flutter companion app for the FYFIT Smart Ring that syncs real-time health, sleep, and activity metrics over Bluetooth Low Energy with offline SQLite history and Firebase integration.",
+  "detailedDescription": "FYFIT (smart_ring) is a cross-platform Flutter companion application built to pair with the FYFIT Smart Ring over Bluetooth Low Energy (BLE). It bridges a GetX-powered Flutter interface with a native Android BLE service via MethodChannel to stream live step counts, calories burned, distance, active duration, heart rate, sleep duration, and ring battery status. Activity records are persisted locally in an on-device SQLite database (smartRing.db) for offline history tracking, while Firebase Authentication and Cloud Firestore power user accounts, profile data, and dynamic product/ad recommendations.",
+  "platforms": [
+    "Android",
+    "iOS"
+  ],
+  "technologies": [
+    "Flutter 3.29.3 (FVM)",
+    "Dart",
+    "GetX",
+    "Bluetooth Low Energy (flutter_blue_plus & Android MethodChannel)",
+    "Firebase Auth",
+    "Cloud Firestore",
+    "Firebase Storage",
+    "SQLite (sqflite)",
+    "Syncfusion Flutter Charts",
+    "Fluttermoji"
+  ],
+  "features": [
+    "BLE Smart Ring discovery, pairing, live connection status, and battery level monitoring",
+    "Real-time tracking for steps, calories, distance, active duration, heart rate, and sleep",
+    "Interactive radial progress indicators and sleep/activity charts via Syncfusion Flutter Charts",
+    "Offline-first activity history persisted locally in SQLite (smartRing.db)",
+    "Firebase Authentication, Cloud Firestore product recommendations, and customizable Fluttermoji user profiles"
+  ],
+  "coverImage": "images/dashboard.webp",
+  "heroImages": [
+    "images/dashboard.webp",
+    "images/nearby-ble.webp"
+  ],
+  "galleryImages": [
+    "images/dashboard.webp",
+    "images/add-device.webp",
+    "images/nearby-ble.webp",
+    "images/workout-hd.webp",
+    "images/store.webp",
+    "images/profile.webp",
+    "images/customize.webp",
+    "images/sign-in.webp",
+    "images/sign-up.webp"
+  ],
+  "imageDescriptions": {
+    "images/dashboard.webp": "Main Dashboard screen featuring a time-aware greeting, a quick 'Add A Device' prompt for pairing the FYFIT Smart Ring, and live health cards. Displays Syncfusion radial progress rings for Steps, Calories, and Duration alongside Sleep Duration and Heart Rate tracking.",
+    "images/add-device.webp": "Add Device pairing screen guiding users before scanning for their FYFIT Smart Ring. Lists device binding requirements to ensure the ring is powered on/charging and phone Bluetooth is enabled.",
+    "images/nearby-ble.webp": "Nearby BLE Devices scanner powered by flutter_blue_plus and native Android BLE services. Lists discovered Bluetooth devices with their MAC addresses, live RSSI signal strength in dBm, and one-tap Connect actions.",
+    "images/workout-hd.webp": "Activity History and Workout Records tab displaying a 7-day radial summary for Steps, Calories, and Duration backed by local SQLite storage (smartRing.db). Also surfaces recorded workout sessions with total time, calories burned, and duration.",
+    "images/store.webp": "FYFIT Store tab powered by Cloud Firestore, showcasing featured smart ring banners and a 'Recommended for You' product grid. Tapping a product opens its external store listing via url_launcher.",
+    "images/profile.webp": "User Profile screen displaying the user's Fluttermoji avatar with a Customize button, saved body metrics (Gender, Height, Weight), and account actions. Provides quick access to About, Logout, and Delete Account backed by Firebase Auth and SharedPreferences.",
+    "images/customize.webp": "Interactive Avatar Customizer built with fluttermoji, allowing users to personalize hairstyles, facial features, and accessories with a live preview. Changes are saved directly to the user's profile.",
+    "images/sign-in.webp": "Sign In screen showcasing the FYFIT Smart Ring hero graphic and Firebase Authentication login form. Supports switching between Email and Mobile sign-in modes or navigating to account registration.",
+    "images/sign-up.webp": "Sign Up screen with the FYFIT Smart Ring header and registration form for Name, Date of Birth, Mobile Number, Email, and Password. Creates a new Firebase Auth account and initializes user preferences."
+  },
+  "displayOrder": 1,
+  "links": {
+    "live": null,
+    "demo": "https://drive.google.com/file/d/1y5oWwbI5ihz3jyuY1yiG2BF6Z-sWCCJN/view?usp=sharing",
+    "playStore": null,
+    "appStore": null,
+    "github": "https://github.com/RISHABH-SONII/smart_ring"
+  }
+}
+

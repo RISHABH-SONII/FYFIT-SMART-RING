@@ -32,8 +32,8 @@
   ],
   "coverImage": "images/cover.webp",
   "heroImages": [
+    "images/onboarding-wellness.webp",
     "images/dashboard-dark.webp",
-    "images/dashboard-light.webp",
     "images/insights-dark.webp"
   ],
   "galleryImages": [
